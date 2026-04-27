@@ -1,0 +1,48 @@
+{
+  "feature_cols": [
+    "fuel_type_id",
+    "gap_sec",
+    "impossible_gap",
+    "txn_count_7d",
+    "max_volume_30d",
+    "unique_fuels_7d",
+    "volume_per_day_30d",
+    "log_amount_bonuses",
+    "bonus_amount_ratio",
+    "bonus_earned_7d",
+    "volume_per_day_7d",
+    "user_avg_volume_sofar",
+    "frequency_ratio_7d",
+    "user_station_entropy",
+    "amount_consistency"
+  ],
+  "cat_features": [],
+  "C_GLOBAL": 0.46273307086091475,
+  "c_by_segment": {
+    "0": 0.28511755402130984,
+    "1": 0.5255399866166586,
+    "2": 0.33319825130808717,
+    "3": 0.3208469625973218,
+    "4": 0.5269789255107965,
+    "5": 0.46883734570163504
+  },
+  "calibration_methods": {
+    "c_elkan": 0.46273307086091475,
+    "c_bbe": 0.3502475766230189,
+    "c_elkan_periods": 0.4660436665338503
+  },
+  "val_metrics": {
+    "pr_auc": 0.6495751665000171,
+    "roc_auc": 0.9934338684003359
+  },
+  "optuna_best_params": {
+    "learning_rate": 0.06503658903512023,
+    "depth": 8,
+    "l2_leaf_reg": 5,
+    "min_data_in_leaf": 90
+  },
+  "holdout_periods": [
+    13,
+    14
+  ]
+}
